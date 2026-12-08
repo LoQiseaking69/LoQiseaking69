@@ -5,7 +5,6 @@
 <h1 align="center">Hi 👋, I'm Ant Greene</h1>
 <h3 align="center">Founder of HermiTech · Robotics, systems & quant engineer</h3>
 
-<p align="center"><i>Build. Automate. Secure.</i></p>
 
 I build the whole stack myself: a programming language for robots, the IDE and simulator around it, an operating system to run it on, and the quant engines and apps I trade with. Most of it ships under [**HermiTech**](https://github.com/HermiTech-L3C).
 
