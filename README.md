@@ -18,7 +18,7 @@ I build the whole stack myself: a programming language for robots, the IDE and s
 
 ### 🖥️ Systems & apps
 
-- [**SephOS**](https://github.com/LoQiseaking69/Seph-OS): an experimental Rust/Python OS with a bootable live ISO, its own desktop and Tulpa built in.
+- [**SephOS**](https://github.com/LoQiseaking69/Seph-OS): an experimental OS written in Tulpa, with its own desktop, .RAV IDE and Tulpa built in. Free on your own hardware, or streamed from a cloud GPU with SephOS Cloud (early access, from $35/mo).
 - [**NOMAD OS**](https://github.com/LoQiseaking69/NOMAD-OS): an offline-first Android command center for life abroad: budget and runway, travel, visa rules, an encrypted document vault.
 - [**CORTEX//BOARD**](https://github.com/LoQiseaking69/CortexBoard): local-first notes, tasks and kanban for Android, with an on-device Qwen agent and an MCP tool bus.
 - **LoQi**: an end-to-end encrypted coworking platform. *(private)*
