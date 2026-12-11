@@ -2,7 +2,6 @@
     <img src="https://github.com/LoQiseaking69/LoQiseaking69/blob/main/ASSETS/fin.gif" width="100%" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Ant Greene</h1>
 <h3 align="center">Founder of HermiTech · Robotics, systems & quant engineer</h3>
 
 
