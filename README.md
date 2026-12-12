@@ -2,7 +2,7 @@
     <img src="https://github.com/LoQiseaking69/LoQiseaking69/blob/main/ASSETS/fin.gif" width="100%" />
 </div>
 
-<h3 align="center">Founder of HermiTech · Robotics, systems & quant engineer</h3>
+<h3 align="center">Founder of HermiTech HOLDINGS LLC· Robotics, systems & quant engineer</h3>
 
 
 I build the whole stack myself: a programming language for robots, the IDE and simulator around it, an operating system to run it on, and the quant engines and apps I trade with. Most of it ships under [**HermiTech**](https://github.com/HermiTech-L3C).
